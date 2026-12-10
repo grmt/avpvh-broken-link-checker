@@ -9,7 +9,7 @@ Additions:
 - **URL find and replace** (`includes/class-url-replacer.php`) for the bulk action.
 - **Local lookup of members-only links** (`includes/class-local-links.php`), see below.
 
-Requires PHP 8.4 and WordPress 7.1.
+Requires PHP 8.4 and WordPress 7.2.
 
 ## Links that only members can open
 
