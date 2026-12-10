@@ -3,12 +3,12 @@
  * Plugin Name: AV-PvH Broken Link Checker
  * Plugin URI:  https://github.com/grmt/avpvh-broken-link-checker
  * Description: Checks posts, pages, comments and custom fields for broken links and missing images, with per-host request rules, scheduled reports and bulk link actions.
- * Version:     1.2.0
+ * Version:     1.2.1
  * Author:      grmt
  * Author URI:  https://github.com/grmt/avpvh-broken-link-checker
  * Text Domain: avpvh-broken-link-checker
  * Domain Path: /languages
- * Requires at least: 7.1
+ * Requires at least: 7.2
  * Requires PHP: 8.4
  * License:     GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
